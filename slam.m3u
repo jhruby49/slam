@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="SLAM" tvg-name="SLAM!" tvg-logo="https://raw.githubusercontent.com/jhruby49/slam/main/slam.png" group-title="Dance",SLAM!
+http://stream.slam.nl/slam
